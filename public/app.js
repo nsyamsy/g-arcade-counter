@@ -358,9 +358,6 @@ function applyLang(lang) {
   // re-render dynamic areas
   applyTheme(document.documentElement.dataset.theme)
   if (state.data) {
-    $('buildathonSub').textContent = state.data.hasBuildathon
-      ? t('buildathonSubDetected', state.data.buildathonBadge?.title || 'Build-a-thon')
-      : t('buildathonSubDefault')
     renderMilestones()
     renderSummary()
   }
@@ -670,10 +667,6 @@ async function fetchProfile(profileUrl) {
 
     state.data = data
     loadManualState(data.profileUrl, data.hasBuildathon)
-
-    $('buildathonSub').textContent = data.hasBuildathon
-      ? t('buildathonSubDetected', data.buildathonBadge?.title || 'Build-a-thon')
-      : t('buildathonSubDefault')
 
     renderMilestones()
     renderSummary()
