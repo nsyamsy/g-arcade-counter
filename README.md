@@ -78,6 +78,7 @@ g-arcade-counter/
 │   ├── scoring.js       # Klasifikasi badge (Game / Skill Badge / Non-poin)
 │   └── skillCatalog.js  # Daftar Skill Badge resmi Google Cloud
 ├── public/
+│   ├── favicon.svg      # Logo & favicon aplikasi (SVG)
 │   ├── index.html       # Struktur halaman utama
 │   ├── styles.css       # Styling tema Terang/Gelap & tata letak responsif
 │   └── app.js           # Logika UI, i18n (ID/EN), toast, & state localStorage
