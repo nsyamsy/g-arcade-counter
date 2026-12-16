@@ -196,7 +196,7 @@ const state = {
   filter: 'all',
   search: '',
   useSeasonMilestone: false,
-  lang: localStorage.getItem('arcade_counter_lang') || 'id',
+  lang: localStorage.getItem('arcade_counter_lang') || 'en',
   manual: {
     aiAgent: false,
     buildathon: false,
@@ -314,7 +314,7 @@ function applyTheme(theme) {
 }
 
 function initLang() {
-  if (!I18N[state.lang]) state.lang = 'id'
+  if (!I18N[state.lang]) state.lang = 'en'
   applyLang(state.lang)
 
   document.querySelectorAll('.lang-btn').forEach((btn) => {
